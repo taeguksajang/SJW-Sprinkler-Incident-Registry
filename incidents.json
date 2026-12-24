@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "updated": "2026-12-24",
+  "records": [
+    {
+      "id": "us-2026-12-22-roswell",
+      "date": "2026-12-22",
+      "state": "GA",
+      "county": "Fulton",
+      "city": "Roswell",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "Kitchen fire in a Canton Street apartment",
+      "summary": "The Georgia Sun reported that the sprinkler system kept an apartment fire confined to the kitchen. No injuries were reported, and one resident was displaced.",
+      "sources": [
+        [
+          "The Georgia Sun",
+          "https://thegeorgiasun.com/fire/sprinklers-hold-canton-street-apartment-fire-to-one-kitchen-in-roswell/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "The cause remained under investigation at the time of reporting."
+    },
+    {
+      "id": "us-2026-12-22-fond-du-lac",
+      "date": "2026-12-22",
+      "state": "WI",
+      "county": "Fond du Lac",
+      "city": "Fond du Lac",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Cooking-oil fire in an apartment",
+      "summary": "KFIZ reported that a sprinkler system put out a cooking-oil fire before fire crews arrived. Fire damage stayed within the area of origin; occupants of three apartments were temporarily displaced by water. No injuries were reported.",
+      "sources": [
+        [
+          "KFIZ",
+          "https://kfiz.com/grease-fire-while-cooking-damages-fond-du-lac-apartment/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "md-2026-12-13-silver-spring",
+      "date": "2026-12-13",
+      "state": "MD",
+      "county": "Montgomery",
+      "city": "Silver Spring",
+      "type": "Senior apartments",
+      "outcome": "Limited effectiveness",
+      "title": "Bedroom fire at a senior apartment building",
+      "summary": "MCFRS reported that a sprinkler operated during a bedroom fire, but obstructions and clutter reduced its effectiveness. Firefighters completed suppression. Reported damage was about $200,000.",
+      "sources": [
+        [
+          "Daily Voice",
+          "https://dailyvoice.com/article/sprinklers-activated-but-clutter-complicated-200k-fire-at-maryland-senior-living-facility/"
+        ],
+        [
+          "The MoCo Show",
+          "https://mocoshow.com/2026/12/13/approximately-45-firefighters-respond-to-apartment-fire/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Activation confirmed in reporting; not classified as a failure to activate."
+    },
+    {
+      "id": "md-2026-10-22-salisbury",
+      "date": "2026-10-22",
+      "state": "MD",
+      "county": "Wicomico",
+      "city": "Salisbury",
+      "type": "Senior apartments",
+      "outcome": "Activated; effectiveness unspecified",
+      "title": "Living-room fire at a senior apartment complex",
+      "summary": "CoastTV, citing the State Fire Marshal, reported operation of the building's sprinkler and alarm systems. Firefighters brought the incident under control; six residents were displaced and no injuries were reported.",
+      "sources": [
+        [
+          "CoastTV",
+          "https://www.coasttv.com/news/fire-at-salisbury-senior-living-complex-displaces-six-people/article_e4cf333e-9a42-4b5e-9386-4a76b355721c.html"
+        ],
+        [
+          "Eastern Shore Undercover",
+          "https://www.easternshoreundercover.com/article/fire-at-salisbury-senior-apartments-displaces-six-people.htm"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Extent of suppression attributable to sprinklers alone was not specified."
+    },
+    {
+      "id": "md-2026-10-19-germantown",
+      "date": "2026-10-19",
+      "state": "MD",
+      "county": "Montgomery",
+      "city": "Germantown",
+      "type": "Dwelling",
+      "outcome": "Controlled",
+      "title": "Residential kitchen fire on Gallop Drive",
+      "summary": "Local Germantown Today reported that a residential sprinkler system helped contain a stovetop-related fire. Four people were displaced; no injuries were reported.",
+      "sources": [
+        [
+          "Local Germantown Today",
+          "https://localgermantown.com/house-fire-in-germantown-displaces-four-residents-after-air-fryer-ignites-on-stovetop/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Incident date inferred from Monday in the October 21 report."
+    },
+    {
+      "id": "us-2026-09-15-madison",
+      "date": "2026-09-15",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Dumpster fire in a residential trash room",
+      "summary": "Madison Fire Department reported finding an extinguished trash-room fire after one sprinkler operated. Damage was restricted to the dumpster; residents did not need to relocate.",
+      "sources": [
+        [
+          "City of Madison Fire Department",
+          "https://www.cityofmadison.com/fire/daily-reports/2026-09-15/fire-sprinkler-extinguishes-fire-in-downtown-trash-room"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-09-10-madison",
+      "date": "2026-09-10",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Utility room fire in an apartment",
+      "summary": "Madison Fire Department documented a sprinkler extinguishing a fire in discarded smoking materials. The department reported that water affected an apartment below.",
+      "sources": [
+        [
+          "City of Madison Fire Department",
+          "https://www.cityofmadison.com/fire/daily-reports/2026-09-10/fire-sprinkler-extinguishes-second-apartment-fire-in-a-week"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-09-05-madison",
+      "date": "2026-09-05",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Student housing",
+      "outcome": "Extinguished",
+      "title": "Hallway cart fire in a student high-rise",
+      "summary": "Madison Fire Department reported sprinkler operation and extinguishment of a burning cart near a trash room. Smoke control also operated; no displacement or injuries were reported.",
+      "sources": [
+        [
+          "City of Madison Fire Department",
+          "https://www.cityofmadison.com/fire/daily-reports/2026-09-05/student-high-rise-saved-by-sprinklers"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "md-2026-08-30-bethesda",
+      "date": "2026-08-30",
+      "state": "MD",
+      "county": "Montgomery",
+      "city": "Bethesda",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "High-rise apartment fire on Edgemoor Lane",
+      "summary": "The MoCo Show reported that MCFRS confirmed operation of the sprinkler system in an eleventh-floor apartment fire, with no fire extension to other units.",
+      "sources": [
+        [
+          "The MoCo Show",
+          "https://mocoshow.com/2026/08/30/11th-floor-apartment-fire-reported-at-bethesda-high-rise/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Source indexed report; article availability may vary."
+    },
+    {
+      "id": "us-2026-06-11-tracy",
+      "date": "2026-06-11",
+      "state": "CA",
+      "county": "San Joaquin",
+      "city": "Tracy",
+      "type": "Warehouse",
+      "outcome": "Reported non-operation",
+      "title": "Medical supply warehouse fire: reported water-system problems",
+      "summary": "Fire officials told reporters that sprinkler discharge was not observed and private hydrants had inadequate pressure during the warehouse fire. The precise cause and system performance remain matters for investigation; a roof-origin fire also raises questions about sprinkler coverage.",
+      "sources": [
+        [
+          "Associated Press",
+          "https://apnews.com/article/0c992c2e1da8139094db34e360a5681b"
+        ],
+        [
+          "City of Tracy incident updates",
+          "https://www.cityoftracy.org/News-articles/Fire-at-Medline-Facility-Incident-Update"
+        ],
+        [
+          "KTVU",
+          "https://www.ktvu.com/news/tracy-fire-promontory-parkway"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Preliminary reported non-operation, not a final determination of failure, causation or liability."
+    },
+    {
+      "id": "md-2026-05-26-baltimore",
+      "date": "2026-05-26",
+      "state": "MD",
+      "county": "Baltimore City",
+      "city": "Baltimore",
+      "type": "Senior apartments",
+      "outcome": "Controlled",
+      "title": "High-rise bathroom fire in Northwest Baltimore",
+      "summary": "WBAL-TV reporting confirmed with Baltimore City fire officials that sprinklers contained a bathroom fire. Subsequent water damage affected apartments and elevators; the reported elevator service interruption was not a sprinkler failure.",
+      "sources": [
+        [
+          "WBAL-TV 11 via 98 Rock",
+          "https://www.98online.com/baltimore-senior-high-rise-loses-elevators-after-fire"
+        ],
+        [
+          "WBAL-TV 11",
+          "https://www.wbaltv.com/article/monte-verde-apartments-fire-elevator-outage-baltimore/71642119"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "md-2026-05-15-annapolis",
+      "date": "2026-05-15",
+      "state": "MD",
+      "county": "Anne Arundel",
+      "city": "Annapolis",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "Balcony fire at Bay Forest Court",
+      "summary": "Annapolis Fire Department reported that sprinklers kept a second-floor balcony fire from extending inside the apartments. Officials reported neither injuries nor displacement.",
+      "sources": [
+        [
+          "Annapolis Fire Department",
+          "https://www.annapolis.gov/CivicSend/ViewMessage/message/290569"
+        ],
+        [
+          "Eye On Annapolis",
+          "https://www.eyeonannapolis.net/2026/05/sprinkler-system-contains-balcony-fire-at-annapolis-apartment-building/"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-05-14-vancouver",
+      "date": "2026-05-14",
+      "state": "WA",
+      "county": "Clark",
+      "city": "Vancouver",
+      "type": "Commercial carport",
+      "outcome": "Controlled",
+      "title": "Commercial truck fire under a sprinklered carport",
+      "summary": "Vancouver Fire Department reported that an automatic system restricted the vehicle fire before crews extinguished it. Nearby structures were protected from extension.",
+      "sources": [
+        [
+          "Vancouver Fire Department via FlashAlert",
+          "https://flashalert.net/id/VFD/188568"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-04-28-fairfax",
+      "date": "2026-04-28",
+      "state": "VA",
+      "county": "Fairfax",
+      "city": "West Falls Church",
+      "type": "Retail",
+      "outcome": "Extinguished",
+      "title": "Battery-related fire inside a shopping-center store",
+      "summary": "Fairfax County Fire and Rescue reported that two ceiling sprinklers extinguished a fire before it spread. Investigators attributed ignition to a lithium-ion battery.",
+      "sources": [
+        [
+          "Fairfax County Fire and Rescue Department",
+          "https://ffxfirerescue.wordpress.com/2026/05/07/fire-sprinkler-extinguishes-fire-in-local-business/"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 2
+    },
+    {
+      "id": "us-2026-04-20-new-lenox",
+      "date": "2026-04-20",
+      "state": "IL",
+      "county": "Will",
+      "city": "New Lenox",
+      "type": "Industrial",
+      "outcome": "Controlled",
+      "title": "Paint booth fire at a manufacturing facility",
+      "summary": "The New Lenox Fire Protection District credited sprinklers with containing a paint booth fire. Most of the facility was able to resume production, and no injuries were reported.",
+      "sources": [
+        [
+          "New Lenox Fire Protection District",
+          "https://nlfire.com/news/138/Sprinkler-System-Credited-with-Save-During-New-Lenox-Commercial-Fire"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "md-2026-04-20-towson",
+      "date": "2026-04-20",
+      "state": "MD",
+      "county": "Baltimore",
+      "city": "Towson",
+      "type": "College residence hall",
+      "outcome": "Extinguished",
+      "title": "Fire in a Towson University residence hall",
+      "summary": "The Towerlight reported that an automatic sprinkler stopped a candle-related fire in Glen Tower A. Water damage led to temporary relocation for affected students.",
+      "sources": [
+        [
+          "The Towerlight",
+          "https://thetowerlight.com/glen-tower-fire-started-by-unattended-candle-fire-marshal-says/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "md-2026-04-18-rockville",
+      "date": "2026-04-18",
+      "dateBasis": "Report date",
+      "state": "MD",
+      "county": "Montgomery",
+      "city": "Rockville",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "Bedroom fire at Halpine Road apartments",
+      "summary": "MCFRS spokesperson Pete Piringer told The MoCo Show that the building sprinklers helped contain a fire in a third-floor bedroom. An occupant was treated at a hospital, and multiple units were affected by water.",
+      "sources": [
+        [
+          "The MoCo Show",
+          "https://mocoshow.com/2026/04/18/elderly-resident-injured-after-fire-in-rockville-apartment/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-03-10-madison",
+      "date": "2026-03-10",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Cooking fire on North Walbridge Avenue",
+      "summary": "WMTV reported that Madison firefighters found an operated automatic sprinkler and an extinguished cooking fire. Damage was limited and residents could return.",
+      "sources": [
+        [
+          "WMTV 15 News",
+          "https://www.wmtv15news.com/2026/03/12/automatic-sprinkler-prevents-serious-fire-damage-madison-apartment-complex/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "md-2026-03-05-cambridge",
+      "date": "2026-03-05",
+      "state": "MD",
+      "county": "Dorchester",
+      "city": "Cambridge",
+      "type": "Cinema",
+      "outcome": "Controlled",
+      "title": "Popcorn equipment fire at a movie theater",
+      "summary": "A cinema industry publication, referencing The Star Democrat, reported that sprinklers limited a popcorn-machine fire before firefighters extinguished it. The theater closed temporarily.",
+      "sources": [
+        [
+          "BigScreen Cinema Guide",
+          "https://www.bigscreen.com/biz/j/Cambridge-MD-Popcorn-Machine-Fire-Closes-Theater-Temporarily/8283"
+        ],
+        [
+          "International Fire Suppression Alliance",
+          "https://ifsaglobal.org/march-2026-sprinkler-saves/"
+        ]
+      ],
+      "evidence": "Industry reporting"
+    },
+    {
+      "id": "md-2026-02-21-germantown",
+      "date": "2026-02-21",
+      "state": "MD",
+      "county": "Montgomery",
+      "city": "Germantown",
+      "type": "Dwelling",
+      "outcome": "Controlled",
+      "title": "Kitchen fire at a Bubbling Spring Drive home",
+      "summary": "MCFRS reported through The MoCo Show that the home sprinkler system had brought the kitchen fire under control before fire crews arrived. All four occupants evacuated.",
+      "sources": [
+        [
+          "The MoCo Show",
+          "https://mocoshow.com/2026/02/22/residential-sprinkler-stops-germantown-kitchen-fire/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "md-2026-02-13-clarksburg",
+      "date": "2026-02-13",
+      "state": "MD",
+      "county": "Montgomery",
+      "city": "Clarksburg",
+      "type": "Retail",
+      "outcome": "Extinguished",
+      "title": "Fire at a Clarksburg Premium Outlets store",
+      "summary": "Patch reported that an MCFRS assistant chief credited the sprinkler system with extinguishing a fire at the rear of a clothing store. No injuries were reported; several stores experienced water damage.",
+      "sources": [
+        [
+          "Germantown Patch",
+          "https://patch.com/maryland/germantown/no-injuries-reported-after-fire-breaks-out-clarksburg-premium-outlets"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "md-2026-01-28-bryans-road",
+      "date": "2026-01-28",
+      "dateBasis": "Report date",
+      "state": "MD",
+      "county": "Charles",
+      "city": "Bryans Road",
+      "type": "Dwelling",
+      "outcome": "Controlled",
+      "title": "Garage fire at a McCormick Drive home",
+      "summary": "Charles County Volunteer Fire and EMS said a sidewall sprinkler operating near the garage-to-kitchen opening helped restrain the fire while crews completed suppression. No injuries were reported.",
+      "sources": [
+        [
+          "Charles County Volunteer Fire and EMS",
+          "https://www.ccvfireems.org/apps/public/news/newsView.cfm?News_ID=845"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "md-2026-01-26-elkton",
+      "date": "2026-01-26",
+      "state": "MD",
+      "county": "Cecil",
+      "city": "Elkton",
+      "type": "Dwelling",
+      "outcome": "Activated; effectiveness unspecified",
+      "title": "Garage fire at a Weed Lane residence",
+      "summary": "The Maryland State Fire Marshal recorded activation of alarms and sprinklers and credited them with allowing the household time to escape. Injuries and substantial damage were reported; extinguishment by the sprinklers was not established.",
+      "sources": [
+        [
+          "Maryland Office of the State Fire Marshal",
+          "https://content.govdelivery.com/accounts/MDFIRE/bulletins/4063421"
+        ],
+        [
+          "Maryland State Fire Prevention Commission",
+          "https://mdsp.maryland.gov/media/739#page=7"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "md-2026-01-19-towson",
+      "date": "2026-01-19",
+      "state": "MD",
+      "county": "Baltimore",
+      "city": "Towson",
+      "type": "Mixed-use high-rise",
+      "outcome": "Impairment",
+      "title": "High-rise fire during a documented sprinkler outage",
+      "summary": "Minutes of the Maryland State Fire Prevention Commission record that the installed sprinkler system was out of service because of a fire pump problem and that a fire watch was in effect. The State Fire Marshal assisted the investigation.",
+      "sources": [
+        [
+          "Maryland State Fire Prevention Commission, February 2026 minutes",
+          "https://mdsp.maryland.gov/media/739#page=7"
+        ]
+      ],
+      "evidence": "Official commission record",
+      "note": "No finding of fault or final cause of system impairment is asserted."
+    }
+  ]
+}
