@@ -40,6 +40,26 @@
       "evidence": "Media citing fire officials"
     },
     {
+      "id": "us-2026-12-17-bloomingdale",
+      "date": "2026-12-17",
+      "state": "IL",
+      "county": "DuPage",
+      "city": "Bloomingdale",
+      "type": "Commercial salon and spa",
+      "outcome": "Controlled",
+      "title": "Commercial dryer fire at Tricoci Salon & Spa",
+      "summary": "Erik Hoffer, executive director of the Northern Illinois Fire Sprinkler Advisory Board, reported that one sprinkler contained a laundry-room dryer fire. His LinkedIn report attributed to Fire Marshal Michael Gross the same-day reopening of the salon. No injuries were reported.",
+      "sources": [
+        [
+          "NewsBreak / DuComm dispatch (incident corroboration)",
+          "https://www.newsbreak.com/bloomingdale-il/crime/40929_1797521501_yhbwgwyd-appliance-fire-at-business-near-stratford-drive-in-bloomingdale"
+        ]
+      ],
+      "evidence": "Industry reporting",
+      "heads": 1,
+      "note": "Sprinkler performance and reopening are attributed to Hoffer’s LinkedIn report, reviewed from a submitted screenshot; the original post permalink was unavailable. Dispatch confirms the date and location, but its preliminary report suggested extension; it does not establish final fire spread or sprinkler performance."
+    },
+    {
       "id": "md-2026-12-13-silver-spring",
       "date": "2026-12-13",
       "state": "MD",
