@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-26T23:58:25.070Z",
   "records": [
     {
       "id": "us-2026-12-24-los-angeles-sun-valley",
@@ -41,6 +41,24 @@
       "note": "Operational report; the final cause and extinguishment by sprinklers were not established."
     },
     {
+      "id": "us-2026-12-22-fond-du-lac",
+      "date": "2026-12-22",
+      "state": "WI",
+      "county": "Fond du Lac",
+      "city": "Fond du Lac",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Cooking-oil fire in an apartment",
+      "summary": "KFIZ reported that a sprinkler system put out a cooking-oil fire before fire crews arrived. Fire damage stayed within the area of origin; occupants of three apartments were temporarily displaced by water. No injuries were reported.",
+      "sources": [
+        [
+          "KFIZ",
+          "https://kfiz.com/grease-fire-while-cooking-damages-fond-du-lac-apartment/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
       "id": "us-2026-12-22-roswell",
       "date": "2026-12-22",
       "state": "GA",
@@ -58,24 +76,6 @@
       ],
       "evidence": "Media citing fire officials",
       "note": "The cause remained under investigation at the time of reporting."
-    },
-    {
-      "id": "us-2026-12-22-fond-du-lac",
-      "date": "2026-12-22",
-      "state": "WI",
-      "county": "Fond du Lac",
-      "city": "Fond du Lac",
-      "type": "Apartments",
-      "outcome": "Extinguished",
-      "title": "Cooking-oil fire in an apartment",
-      "summary": "KFIZ reported that a sprinkler system put out a cooking-oil fire before fire crews arrived. Fire damage stayed within the area of origin; occupants of three apartments were temporarily displaced by water. No injuries were reported.",
-      "sources": [
-        [
-          "KFIZ",
-          "https://kfiz.com/grease-fire-while-cooking-damages-fond-du-lac-apartment/"
-        ]
-      ],
-      "evidence": "Media citing fire officials"
     },
     {
       "id": "us-2026-12-21-madison",
@@ -140,6 +140,24 @@
       "note": "An unattended candle was identified as the preliminary cause; investigation was ongoing."
     },
     {
+      "id": "us-2026-12-14-apple-valley",
+      "date": "2026-12-14",
+      "state": "MN",
+      "county": "Dakota",
+      "city": "Apple Valley",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "Apartment parking garage storage fire",
+      "summary": "The fire chief credited sprinklers with confining a fire to a garage storage area. Firefighters extinguished the small remaining fire; no injuries were reported.",
+      "sources": [
+        [
+          "Limitless Media News",
+          "https://www.limitless-news.com/local/apple-valley-gabella-parkside-apartments-fire"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
       "id": "md-2026-12-13-silver-spring",
       "date": "2026-12-13",
       "state": "MD",
@@ -161,6 +179,42 @@
       ],
       "evidence": "Media citing fire officials",
       "note": "Activation confirmed in reporting; not classified as a failure to activate."
+    },
+    {
+      "id": "us-2026-12-09-navarre",
+      "date": "2026-12-09",
+      "state": "FL",
+      "county": "Santa Rosa",
+      "city": "Navarre",
+      "type": "Educational",
+      "outcome": "Extinguished",
+      "title": "High school science laboratory fire",
+      "summary": "Holley-Navarre Fire District reported that sprinklers extinguished a fire in a school science lab involving an experiment. No injuries were reported.",
+      "sources": [
+        [
+          "FOX10 News",
+          "https://www.fox10tv.com/2026/12/09/lab-fire-navarre-high-school-sets-off-sprinkler-system/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-12-07-madison",
+      "date": "2026-12-07",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "North-side apartment stovetop fire",
+      "summary": "The fire alarm alerted crews to an unoccupied apartment where a sprinkler had put out a stovetop fire. Firefighters confirmed there was no extension.",
+      "sources": [
+        [
+          "City of Madison Fire Department",
+          "https://www.cityofmadison.com/fire/daily-reports/2026-12-07/crews-respond-to-fire-on-north-side"
+        ]
+      ],
+      "evidence": "Official fire agency"
     },
     {
       "id": "us-2026-12-07-muscatine",
@@ -186,6 +240,25 @@
       "note": "Incident date established from the Monday incident described in KCRG's December 8 report. The number of operated sprinklers was not reported."
     },
     {
+      "id": "us-2026-11-28-shreveport",
+      "date": "2026-11-28",
+      "state": "LA",
+      "county": "Caddo",
+      "city": "Shreveport",
+      "type": "Apartments",
+      "outcome": "Activated; effectiveness unspecified",
+      "title": "Fairfield Avenue apartment fire",
+      "summary": "Shreveport fire officials reported the fire was confined to a second-floor unit and the sprinkler system activated, with water affecting the floor below. One occupant sustained minor injuries.",
+      "sources": [
+        [
+          "KSLA",
+          "https://www.ksla.com/2026/11/29/1-person-taken-hospital-after-shreveport-apartment-fire/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "The official account cited by KSLA confirms activation and containment, but does not separately establish sprinkler effectiveness."
+    },
+    {
       "id": "md-2026-10-22-salisbury",
       "date": "2026-10-22",
       "state": "MD",
@@ -209,6 +282,25 @@
       "note": "Extent of suppression attributable to sprinklers alone was not specified."
     },
     {
+      "id": "us-2026-10-21-silver-spring-township",
+      "date": "2026-10-21",
+      "state": "PA",
+      "county": "Cumberland",
+      "city": "Silver Spring Township",
+      "type": "Dwelling",
+      "outcome": "Extinguished",
+      "title": "Residential kitchen fire",
+      "summary": "New Kingstown Fire Company reported finding an operating sprinkler that extinguished a kitchen fire. Crews shut down the water and verified no additional fire spread.",
+      "sources": [
+        [
+          "New Kingstown Fire Company",
+          "https://www.newkingstownfire.com/news/1876/Residential-Sprinkler-Does-Its-Job"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1
+    },
+    {
       "id": "md-2026-10-19-germantown",
       "date": "2026-10-19",
       "state": "MD",
@@ -226,6 +318,60 @@
       ],
       "evidence": "Media citing fire officials",
       "note": "Incident date inferred from Monday in the October 21 report."
+    },
+    {
+      "id": "us-2026-10-07-bismarck",
+      "date": "2026-10-07",
+      "state": "ND",
+      "county": "Burleigh",
+      "city": "Bismarck",
+      "type": "Commercial",
+      "outcome": "Extinguished",
+      "title": "Vehicle service bay equipment fire",
+      "summary": "Bismarck firefighters found an equipment fire already extinguished by the building's automatic sprinkler system. Damage was limited to one service bay; no injuries were reported.",
+      "sources": [
+        [
+          "City of Bismarck Fire Department",
+          "https://www.bismarcknd.gov/m/newsflash/Archive/Item/9088?arcId=16929"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-10-02-honolulu",
+      "date": "2026-10-02",
+      "state": "HI",
+      "county": "Honolulu",
+      "city": "Honolulu",
+      "type": "Mixed-use high-rise",
+      "outcome": "Controlled",
+      "title": "High-rise residential oven fire",
+      "summary": "Honolulu Fire Department found an activated sprinkler system controlling an oven fire in a 30th-floor unit. Crews confirmed extinguishment and assisted with water removal.",
+      "sources": [
+        [
+          "Honolulu Fire Department",
+          "https://fire.honolulu.gov/2026/10/03/residential-highrise-building-fire-extinguished-in-honolulu/"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-09-30-lebanon",
+      "date": "2026-09-30",
+      "state": "NH",
+      "county": "Grafton",
+      "city": "Lebanon",
+      "type": "Healthcare research",
+      "outcome": "Controlled",
+      "title": "Medical center laboratory equipment fire",
+      "summary": "Lebanon Fire Department confirmed the sprinklers confined a laboratory equipment fire to its immediate area. Firefighters addressed the remaining smoke and checked for spread.",
+      "sources": [
+        [
+          "Lebanon Fire Department",
+          "https://www.lebanonnh.gov/m/newsflash/Home/Detail/6500"
+        ]
+      ],
+      "evidence": "Official fire agency"
     },
     {
       "id": "us-2026-09-15-madison",
@@ -303,6 +449,198 @@
       "note": "Source indexed report; article availability may vary."
     },
     {
+      "id": "us-2026-08-30-anniston",
+      "date": "2026-08-30",
+      "state": "AL",
+      "county": "Calhoun",
+      "city": "Anniston",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Wesley Park apartment cooking fire",
+      "summary": "Firefighters found a second-floor cooking fire already extinguished by the automatic sprinkler system. Crews stayed to help protect belongings and check the apartment.",
+      "sources": [
+        [
+          "ABC 33/40",
+          "https://abc3340.com/news/local/sprinkler-system-contains-cooking-fire-at-anniston-apartments"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-08-28-boise",
+      "date": "2026-08-28",
+      "state": "ID",
+      "county": "Ada",
+      "city": "Boise",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "Apartment stove fire",
+      "summary": "A Boise Fire Department submission to NFSA described a first-floor kitchen fire controlled by one sprinkler. Firefighters found the unit unoccupied; no injuries were reported.",
+      "sources": [
+        [
+          "National Fire Sprinkler Magazine, Nov–Dec 2026 (Boise Fire Department submission)",
+          "https://fliphtml5.com/NFSA1905/NFSM-nov-dec-2026-v5_no-label/"
+        ]
+      ],
+      "evidence": "Industry reporting",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-08-24-orange",
+      "date": "2026-08-24",
+      "state": "CA",
+      "county": "Orange",
+      "city": "Orange",
+      "type": "Educational",
+      "outcome": "Controlled",
+      "title": "Classroom laboratory equipment fire",
+      "summary": "The fire department reported that the sprinkler system confined an equipment fire to a laboratory. No injuries were reported; crews conducted overhaul and salvage.",
+      "sources": [
+        [
+          "Orange City Fire Department",
+          "https://www.orangecityfire.org/news/north-center-street"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-08-21-fitchburg",
+      "date": "2026-08-21",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Fitchburg",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Apartment unattended cooking fire",
+      "summary": "Fitchburg Fire Department reported that sprinklers put out a stove fire before arrival. Damage was minor and residents were able to remain in the building.",
+      "sources": [
+        [
+          "City of Fitchburg Fire Department",
+          "https://www.fitchburgwi.gov/m/NewsFlash/Home/Detail/2661"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-08-20-buford",
+      "date": "2026-08-20",
+      "state": "GA",
+      "county": "Gwinnett",
+      "city": "Buford",
+      "type": "Retail",
+      "outcome": "Extinguished",
+      "title": "Mall janitorial closet fire",
+      "summary": "Gwinnett County firefighters reported that sprinklers put out a fire in a retailer's janitorial closet before arrival, without fire extension beyond that room.",
+      "sources": [
+        [
+          "Gwinnett County Fire and Emergency Services",
+          "https://www.gwinnettcounty.com/-/news-events/news-releases/news-details/small-fire-in-janitorial-closet-extinguished-by-sprinklers"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-08-02-killeen",
+      "date": "2026-08-02",
+      "state": "TX",
+      "county": "Bell",
+      "city": "Killeen",
+      "type": "Hotel",
+      "outcome": "Controlled",
+      "title": "Hotel overnight fire",
+      "summary": "The city reported that an automatic sprinkler system contained the hotel fire, preventing extension and reducing building damage. No injuries were reported.",
+      "sources": [
+        [
+          "City of Killeen Fire Department",
+          "https://www.killeentexas.gov/m/newsflash/home/detail/3028"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-07-25-portland",
+      "date": "2026-07-25",
+      "state": "OR",
+      "county": "Multnomah",
+      "city": "Portland",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "High-rise apartment kitchen fire",
+      "summary": "Local reporting attributed containment of a 14th-floor kitchen fire to the building's sprinklers; firefighters completed the response.",
+      "sources": [
+        [
+          "K103 Portland",
+          "https://k103.iheart.com/featured/portland-local-news/content/2026-07-26-firefighters-stop-high-rise-fire/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-07-04-parkersburg",
+      "date": "2026-07-04",
+      "state": "WV",
+      "county": "Wood",
+      "city": "Parkersburg",
+      "type": "Warehouse",
+      "outcome": "Impairment",
+      "title": "Warehouse fire and rekindle during sprinkler outage",
+      "summary": "Sprinklers activated in the initial warehouse fire on July 4. Fire officials reported that the system had been shut down for repairs and remained impaired when the fire rekindled July 5 and spread. This is one incident sequence.",
+      "sources": [
+        [
+          "WV MetroNews",
+          "https://wvmetronews.com/2026/07/06/fire-is-contained-but-it-will-take-days-to-put-out/"
+        ],
+        [
+          "WTAP",
+          "https://www.wtap.com/2026/07/06/peoples-cartage-warehouse-fire-reignites-prompting-state-emergency-wood-county/?outputType=amp"
+        ],
+        [
+          "West Virginia DEP",
+          "https://dep.wv.gov/key-issues/Pages/peoples-cartage-warehouse-fire-response.aspx"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Initial operation and subsequent impairment are distinguished; the July 5 rekindle is not counted as a separate record."
+    },
+    {
+      "id": "us-2026-06-28-west-hartford",
+      "date": "2026-06-28",
+      "state": "CT",
+      "county": "Hartford",
+      "city": "West Hartford",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Apartment kitchen fire",
+      "summary": "Fire officials reported that the building's sprinkler system extinguished a kitchen fire and prevented its spread to other areas. Twelve residents were displaced.",
+      "sources": [
+        [
+          "WFSB",
+          "https://www.wfsb.com/2026/06/28/12-residents-displaced-following-fire-west-hartford-apartment-building/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-06-12-medford",
+      "date": "2026-06-12",
+      "state": "OR",
+      "county": "Jackson",
+      "city": "Medford",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Apartment mattress and bedding fire",
+      "summary": "Medford Fire Department found a mattress and bedding fire already extinguished by one sprinkler on arrival. Fire damage did not extend outside the room.",
+      "sources": [
+        [
+          "City of Medford",
+          "https://www.medfordoregon.gov/News-Articles/Fourth-Sprinkler-Activation-This-Year-Prevents-Major-Fire-Loss"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1,
+      "dateBasis": "Report date"
+    },
+    {
       "id": "us-2026-06-11-tracy",
       "date": "2026-06-11",
       "state": "CA",
@@ -328,6 +666,43 @@
       ],
       "evidence": "Media citing fire officials",
       "note": "Preliminary reported non-operation, not a final determination of failure, causation or liability."
+    },
+    {
+      "id": "us-2026-06-10-brick",
+      "date": "2026-06-10",
+      "state": "NJ",
+      "county": "Ocean",
+      "city": "Brick",
+      "type": "Restaurant",
+      "outcome": "Controlled",
+      "title": "Restaurant kitchen cooking-oil fire",
+      "summary": "Fire officials credited one sprinkler head with controlling burning cooking oil at a restaurant. Personnel secured the system and ventilated the premises.",
+      "sources": [
+        [
+          "Jersey Shore Online",
+          "https://www.jerseyshoreonline.com/brick/sprinkler-saves-ocean-county-restaurant-from-fire/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-06-02-horace",
+      "date": "2026-06-02",
+      "state": "ND",
+      "county": "Cass",
+      "city": "Horace",
+      "type": "Educational",
+      "outcome": "Controlled",
+      "title": "High school classroom fire",
+      "summary": "Southern Valley Fire & Rescue reported that the school's automatic suppression system helped confine a classroom fire. No injuries were reported.",
+      "sources": [
+        [
+          "Valley News Live",
+          "https://www.valleynewslive.com/2026/06/04/sprinklers-limit-damage-horace-high-school-classroom-fire/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
     },
     {
       "id": "md-2026-05-26-baltimore",
@@ -392,6 +767,101 @@
       "evidence": "Official fire agency"
     },
     {
+      "id": "us-2026-05-10-albuquerque",
+      "date": "2026-05-10",
+      "state": "NM",
+      "county": "Bernalillo",
+      "city": "Albuquerque",
+      "type": "Apartments",
+      "outcome": "Activated; effectiveness unspecified",
+      "title": "Northwest apartment fire",
+      "summary": "Albuquerque Fire Rescue reported working sprinklers and alarms on arrival at a third-floor apartment fire. Crews controlled the fire; no injuries were reported and three residents were displaced.",
+      "sources": [
+        [
+          "96.3 KKOB",
+          "https://www.newsradiokkob.com/2026/05/11/59722/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Activation is confirmed; the report does not quantify how much of the suppression was attributable to sprinklers."
+    },
+    {
+      "id": "us-2026-05-06-duluth",
+      "date": "2026-05-06",
+      "state": "MN",
+      "county": "St. Louis",
+      "city": "Duluth",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "Third-floor apartment fire",
+      "summary": "Duluth Fire Department found the sprinkler system suppressing a unit fire and credited it with preventing spread to the rest of the building. One tenant was displaced; no injuries were reported.",
+      "sources": [
+        [
+          "City of Duluth Fire Department",
+          "https://duluthmn.gov/web-subscriptions/View-press-release/?prid=8386"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-05-04-gaffney",
+      "date": "2026-05-04",
+      "state": "SC",
+      "county": "Cherokee",
+      "city": "Gaffney",
+      "type": "Retail",
+      "outcome": "Controlled",
+      "title": "Outlet mall fire",
+      "summary": "Fire crews reported the automatic sprinklers held the fire in check until firefighters could complete suppression at the outlet mall.",
+      "sources": [
+        [
+          "FOX Carolina",
+          "https://www.foxcarolina.com/2026/05/04/crews-respond-overnight-fire-gaffney-outlets/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-05-04-oro-valley",
+      "date": "2026-05-04",
+      "state": "AZ",
+      "county": "Pima",
+      "city": "Oro Valley",
+      "type": "Daycare",
+      "outcome": "Extinguished",
+      "title": "Daycare room fire",
+      "summary": "Golder Ranch Fire District reported a fire confined to one room and extinguished by the sprinkler system. There were no reported injuries.",
+      "sources": [
+        [
+          "KOLD 13 News",
+          "https://www.kold.com/2026/05/04/fire-reported-oro-valley-daycare/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-04-29-draper",
+      "date": "2026-04-29",
+      "state": "UT",
+      "county": "Salt Lake",
+      "city": "Draper",
+      "type": "Nursing home",
+      "outcome": "Extinguished",
+      "title": "Rehabilitation center resident room fire",
+      "summary": "Draper fire officials reported the automatic sprinklers extinguished the fire before crews arrived. The facility was evacuated; one person was transported for evaluation.",
+      "sources": [
+        [
+          "ABC4 Utah via AOL",
+          "https://www.aol.com/articles/fire-breaks-draper-rehabilitation-center-185056000.html"
+        ],
+        [
+          "Daily Dispatch",
+          "https://dailydispatch.com/fire-news/utah/one-hospitalized-residents-evacuated-after-fire-starts-at-draper-care-center/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
       "id": "us-2026-04-28-fairfax",
       "date": "2026-04-28",
       "state": "VA",
@@ -411,22 +881,23 @@
       "heads": 2
     },
     {
-      "id": "us-2026-04-20-new-lenox",
-      "date": "2026-04-20",
-      "state": "IL",
-      "county": "Will",
-      "city": "New Lenox",
+      "id": "us-2026-04-27-water-valley",
+      "date": "2026-04-27",
+      "state": "MS",
+      "county": "Yalobusha",
+      "city": "Water Valley",
       "type": "Industrial",
-      "outcome": "Controlled",
-      "title": "Paint booth fire at a manufacturing facility",
-      "summary": "The New Lenox Fire Protection District credited sprinklers with containing a paint booth fire. Most of the facility was able to resume production, and no injuries were reported.",
+      "outcome": "Limited effectiveness",
+      "title": "Manufacturing machinery fire",
+      "summary": "The fire chief reported that the location of a fire beneath a machine made extinguishment by the building's sprinkler system difficult. The department responded and heat and smoke damage were reported to be minimal.",
       "sources": [
         [
-          "New Lenox Fire Protection District",
-          "https://nlfire.com/news/138/Sprinkler-System-Credited-with-Save-During-New-Lenox-Commercial-Fire"
+          "North Mississippi Herald",
+          "https://www.yalnews.com/2026/04/29/minimal-damage-in-solero-fire/"
         ]
       ],
-      "evidence": "Official fire agency"
+      "evidence": "Media citing fire officials",
+      "note": "Fire chief identified a shielding/obstruction challenge; the report does not establish a mechanical sprinkler system failure."
     },
     {
       "id": "md-2026-04-20-towson",
@@ -445,6 +916,24 @@
         ]
       ],
       "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-04-20-new-lenox",
+      "date": "2026-04-20",
+      "state": "IL",
+      "county": "Will",
+      "city": "New Lenox",
+      "type": "Industrial",
+      "outcome": "Controlled",
+      "title": "Paint booth fire at a manufacturing facility",
+      "summary": "The New Lenox Fire Protection District credited sprinklers with containing a paint booth fire. Most of the facility was able to resume production, and no injuries were reported.",
+      "sources": [
+        [
+          "New Lenox Fire Protection District",
+          "https://nlfire.com/news/138/Sprinkler-System-Credited-with-Save-During-New-Lenox-Commercial-Fire"
+        ]
+      ],
+      "evidence": "Official fire agency"
     },
     {
       "id": "md-2026-04-18-rockville",
@@ -466,6 +955,177 @@
       "evidence": "Media citing fire officials"
     },
     {
+      "id": "us-2026-04-11-madison",
+      "date": "2026-04-11",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "East-side apartment cooking fire",
+      "summary": "A sprinkler stopped a cooking-oil fire in a third-floor apartment. Firefighters ventilated the unit and helped remove water; the occupant was uninjured.",
+      "sources": [
+        [
+          "City of Madison Fire Department",
+          "https://www.cityofmadison.com/fire/daily-reports/2026-04-11/sprinkler-extinguishes-cooking-fire-in-east-side-apartment"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-04-09-cincinnati",
+      "date": "2026-04-09",
+      "state": "OH",
+      "county": "Hamilton",
+      "city": "Cincinnati",
+      "type": "Healthcare",
+      "outcome": "Controlled",
+      "title": "Clinic storage room fire",
+      "summary": "Cincinnati fire officials reported a small fire inside a storage room that was contained by the sprinkler system.",
+      "sources": [
+        [
+          "FOX19",
+          "https://www.fox19.com/2026/04/10/intruder-set-fire-cincinnatis-planned-parenthood-ceo-says/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-04-08-lincoln",
+      "date": "2026-04-08",
+      "state": "NE",
+      "county": "Lancaster",
+      "city": "Lincoln",
+      "type": "Industrial",
+      "outcome": "Controlled",
+      "title": "Recycling facility cardboard fire",
+      "summary": "Lincoln Fire and Rescue reported that sprinklers operated in the cardboard collection area and helped crews bring the fire under control.",
+      "sources": [
+        [
+          "KFOR",
+          "https://www.kfornow.com/fire-wednesday-morning-at-downtown-lincoln-recycling-facility/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-04-06-milwaukee",
+      "date": "2026-04-06",
+      "state": "WI",
+      "county": "Milwaukee",
+      "city": "Milwaukee",
+      "type": "Self-storage",
+      "outcome": "Impairment",
+      "title": "Self-storage fire with system out of service",
+      "summary": "A subsequent Milwaukee Fire Department investigation reported that the sprinkler and fire detection systems were out of service during the April fire at the U-Haul facility.",
+      "sources": [
+        [
+          "CBS 58",
+          "https://www.cbs58.com/news/PLej4IuHMyUb7lqL"
+        ],
+        [
+          "Daily Dispatch",
+          "https://dailydispatch.com/fire-news/wisconsin/milwaukee-fire-second-u-haul-fire-likely-sparked-by-electrical-malfunction-possible-negligence/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Later fire investigation reporting clarifies the impairment; this is not a sprinkler-head defect finding."
+    },
+    {
+      "id": "us-2026-04-05-cambridge",
+      "date": "2026-04-05",
+      "state": "MA",
+      "county": "Middlesex",
+      "city": "Cambridge",
+      "type": "College residence hall",
+      "outcome": "Controlled",
+      "title": "Harvard dormitory room fire",
+      "summary": "One sprinkler kept a fourth-floor dormitory fire confined to the room and its contents. Firefighters completed extinguishment; occupants evacuated without reported injury.",
+      "sources": [
+        [
+          "Cambridge Fire Department",
+          "https://www.cambridgema.gov/cfd/news/detail?path=%2Fsitecore%2Fcontent%2Fhome%2Fcfd%2Fnews%2F2026%2F04%2Ffireat53bowstreetapril5%2C2026"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-04-03-topeka",
+      "date": "2026-04-03",
+      "state": "KS",
+      "county": "Shawnee",
+      "city": "Topeka",
+      "type": "Nursing home",
+      "outcome": "Controlled",
+      "title": "Nursing home electrical fire",
+      "summary": "Fire officials reported that sprinklers had suppressed a fire in a care area before firefighters completed extinguishment. Some residents were relocated due to smoke; no injuries were reported.",
+      "sources": [
+        [
+          "WIBW",
+          "https://www.wibw.com/2026/04/03/crews-respond-early-morning-fire-topeka-nursing-home/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-03-24-marion",
+      "date": "2026-03-24",
+      "state": "IA",
+      "county": "Linn",
+      "city": "Marion",
+      "type": "Industrial",
+      "outcome": "Controlled",
+      "title": "Recycling facility cardboard fire",
+      "summary": "The fire department said sprinklers contained a cardboard fire at a recycling facility. Crews spent several hours extinguishing hot spots; no injuries were reported.",
+      "sources": [
+        [
+          "KCRG-TV9",
+          "https://www.kcrg.com/2026/03/25/marion-firefighters-spend-several-hours-scene-overnight-business-fire/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-03-15-montpelier",
+      "date": "2026-03-15",
+      "state": "VT",
+      "county": "Washington",
+      "city": "Montpelier",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Elm Street apartment fire",
+      "summary": "The fire chief reported that one sprinkler extinguished a fire and kept damage to the area of origin in the apartment.",
+      "sources": [
+        [
+          "The Bridge",
+          "https://thebridgevt.org/2026/03/heard-on-the-street-mar-18-2026/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-03-10-cranston",
+      "date": "2026-03-10",
+      "state": "RI",
+      "county": "Providence",
+      "city": "Cranston",
+      "type": "Warehouse",
+      "outcome": "Controlled",
+      "title": "Food distribution warehouse fire",
+      "summary": "The assistant fire chief credited sprinkler operation with stopping further spread after a loading-dock fire caused substantial damage. Employees evacuated safely.",
+      "sources": [
+        [
+          "WJAR NBC 10",
+          "https://turnto10.com/news/local/fire-significantly-damages-building-in-cranston-2032-plainfield-pike-march-10-2026"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "Although the fire caused major damage, the fire official reported that sprinklers stopped additional spread."
+    },
+    {
       "id": "us-2026-03-10-madison",
       "date": "2026-03-10",
       "state": "WI",
@@ -479,6 +1139,60 @@
         [
           "WMTV 15 News",
           "https://www.wmtv15news.com/2026/03/12/automatic-sprinkler-prevents-serious-fire-damage-madison-apartment-complex/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-03-09-fayetteville",
+      "date": "2026-03-09",
+      "state": "AR",
+      "county": "Washington",
+      "city": "Fayetteville",
+      "type": "Student housing",
+      "outcome": "Controlled",
+      "title": "Student apartment cooking fire",
+      "summary": "Fayetteville fire officials credited the sprinkler system with suppressing most of a second-floor cooking fire before crews arrived; one person was transported to hospital.",
+      "sources": [
+        [
+          "Daily Dispatch / KNWA",
+          "https://dailydispatch.com/fire-news/arkansas/cooking-mishap-leads-to-fire-in-downtown-fayetteville/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-03-08-scarborough",
+      "date": "2026-03-08",
+      "state": "ME",
+      "county": "Cumberland",
+      "city": "Scarborough",
+      "type": "Industrial",
+      "outcome": "Controlled",
+      "title": "Cannabis facility water heater fire",
+      "summary": "Fire officials reported that sprinklers confined a fire attributed to a malfunctioning water heater to one room. No injuries were reported.",
+      "sources": [
+        [
+          "Portland Press Herald",
+          "https://www.pressherald.com/2026/03/08/fire-damages-scarborough-cannabis-business/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-03-06-reno",
+      "date": "2026-03-06",
+      "state": "NV",
+      "county": "Washoe",
+      "city": "Reno",
+      "type": "High-rise building",
+      "outcome": "Extinguished",
+      "title": "Downtown high-rise fire",
+      "summary": "Officials reported that the building sprinkler system extinguished a small fire before it could spread. The fire alarm prompted a substantial emergency response.",
+      "sources": [
+        [
+          "Daily Dispatch",
+          "https://dailydispatch.com/fire-news/nevada/small-fire-triggers-large-emergency-response-at-downtown-reno-high-rise/"
         ]
       ],
       "evidence": "Media citing fire officials"
@@ -506,6 +1220,25 @@
       "evidence": "Industry reporting"
     },
     {
+      "id": "us-2026-03-04-smyrna",
+      "date": "2026-03-04",
+      "state": "DE",
+      "county": "Kent",
+      "city": "Smyrna",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "Apartment laundry room dryer fire",
+      "summary": "One sprinkler confined a dryer fire to the laundry room until firefighters finished extinguishment. The state fire marshal reported no injuries.",
+      "sources": [
+        [
+          "Delaware State Fire Marshal",
+          "https://news.delaware.gov/2026/03/05/smyrna-building-fire/"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1
+    },
+    {
       "id": "md-2026-02-21-germantown",
       "date": "2026-02-21",
       "state": "MD",
@@ -519,6 +1252,42 @@
         [
           "The MoCo Show",
           "https://mocoshow.com/2026/02/22/residential-sprinkler-stops-germantown-kitchen-fire/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-02-18-sitka",
+      "date": "2026-02-18",
+      "state": "AK",
+      "county": "Sitka",
+      "city": "Sitka",
+      "type": "Institutional",
+      "outcome": "Extinguished",
+      "title": "Coast Guard air station kitchen fire",
+      "summary": "The local fire chief reported that a trash can fire was out by the time firefighters arrived following sprinkler activation. The fire investigation identified spontaneous combustion of oily rags.",
+      "sources": [
+        [
+          "KCAW Raven Radio",
+          "https://www.kcaw.org/2026/02/19/trash-fire-contained-at-coast-guard-air-station-sitka/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-02-14-norman",
+      "date": "2026-02-14",
+      "state": "OK",
+      "county": "Cleveland",
+      "city": "Norman",
+      "type": "Assembly",
+      "outcome": "Controlled",
+      "title": "Arena concession fire",
+      "summary": "Video documented sprinkler operation during a popcorn machine fire at a college basketball arena. Fire officials reported the blaze remained within the concession area.",
+      "sources": [
+        [
+          "KYMA / CBS",
+          "https://kyma.com/news/wildfires/2026/02/16/popcorn-machine-catches-fire-during-college-basketball-game/"
         ]
       ],
       "evidence": "Media citing fire officials"
@@ -540,6 +1309,115 @@
         ]
       ],
       "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-02-12-chesterfield",
+      "date": "2026-02-12",
+      "state": "MO",
+      "county": "St. Louis",
+      "city": "Chesterfield",
+      "type": "Senior living",
+      "outcome": "Controlled",
+      "title": "Retirement home laundry room fire",
+      "summary": "Responders reported finding a fire partially extinguished by a sprinkler in the laundry room. Residents sheltered in place and no injuries were reported.",
+      "sources": [
+        [
+          "First Alert 4",
+          "https://www.firstalert4.com/2026/02/12/crews-respond-fire-laundry-room-st-louis-county-retirement-home/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-02-09-bowling-green",
+      "date": "2026-02-09",
+      "state": "KY",
+      "county": "Warren",
+      "city": "Bowling Green",
+      "type": "Commercial",
+      "outcome": "Activated; effectiveness unspecified",
+      "title": "Stadium Park Plaza fire",
+      "summary": "The fire department reported active fire and operating sprinklers on arrival at the plaza. The fire was brought under control; the release did not specify sprinkler suppression performance.",
+      "sources": [
+        [
+          "WBKO",
+          "https://www.wbko.com/2026/02/09/stadium-park-plaza-fire-under-investigation/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-02-09-greeley",
+      "date": "2026-02-09",
+      "state": "CO",
+      "county": "Weld",
+      "city": "Greeley",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Chinook Winds apartment fire",
+      "summary": "A sprinkler system extinguished a second-floor fire before firefighters arrived. Crews rescued a resident, and two residents were relocated within the building.",
+      "sources": [
+        [
+          "City of Greeley",
+          "https://greeleyco.gov/news/2026/20260209-sprinkler-system-prevents-major-fire-spread-at-chinook-winds-apartment-one-resident-rescued/"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-02-03-sault-ste-marie",
+      "date": "2026-02-03",
+      "state": "MI",
+      "county": "Chippewa",
+      "city": "Sault Ste. Marie",
+      "type": "Mixed-use building",
+      "outcome": "Activated; effectiveness unspecified",
+      "title": "Apartment fire in a historic downtown building",
+      "summary": "Fire officials reported a sprinkler waterflow alarm and credited updated fire protection features with limiting spread. The specific effect of the sprinklers was not isolated.",
+      "sources": [
+        [
+          "9&10 News",
+          "https://www.9and10news.com/2026/02/04/sault-ste-marie-fire-linked-to-pet-turning-on-stove/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-02-02-croton-on-hudson",
+      "date": "2026-02-02",
+      "state": "NY",
+      "county": "Westchester",
+      "city": "Croton-on-Hudson",
+      "type": "Commercial",
+      "outcome": "Controlled",
+      "title": "Golf course maintenance building fire",
+      "summary": "The fire department reported that sprinklers helped contain a trash can fire at the maintenance building before additional spread. Firefighters completed extinguishment.",
+      "sources": [
+        [
+          "Daily Voice",
+          "https://dailyvoice.com/article/fire-breaks-out-at-hudson-national-golf-club-in-croton/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-01-30-pittsburg",
+      "date": "2026-01-30",
+      "state": "KS",
+      "county": "Crawford",
+      "city": "Pittsburg",
+      "type": "Commercial",
+      "outcome": "Controlled",
+      "title": "Mechanics shop workbench fire",
+      "summary": "The city reported that sprinkler operation kept a fire near a mechanics shop workbench within its room of origin. No injuries were reported.",
+      "sources": [
+        [
+          "City of Pittsburg",
+          "https://www.pittks.org/news/fire-quickly-extinguished-no-injuries/"
+        ]
+      ],
+      "evidence": "Official fire agency"
     },
     {
       "id": "md-2026-01-28-bryans-road",
@@ -600,6 +1478,105 @@
       ],
       "evidence": "Official commission record",
       "note": "No finding of fault or final cause of system impairment is asserted."
+    },
+    {
+      "id": "us-2026-01-19-harrisonburg",
+      "date": "2026-01-19",
+      "state": "VA",
+      "county": "Harrisonburg (independent city)",
+      "city": "Harrisonburg",
+      "type": "Retail",
+      "outcome": "Controlled",
+      "title": "Large retail store fire",
+      "summary": "Firefighters found sprinklers containing a fire in a Walmart. Crews completed extinguishment, and the fire chief credited the installed system with limiting the incident.",
+      "sources": [
+        [
+          "City of Harrisonburg Fire Department",
+          "https://www.harrisonburgva.gov/sites/default/files/city-manager/files/press-releases/01-19-26%20Early%20Morning%202-Alarm%20Fire%20at%20Walmart%20Contained%20by%20Sprinklers.pdf"
+        ],
+        [
+          "Rocktown Now",
+          "https://rocktownnow.com/news/218812-early-morning-2-alarm-fire-at-walmart-contained-by-sprinklers/"
+        ]
+      ],
+      "evidence": "Official fire agency"
+    },
+    {
+      "id": "us-2026-01-18-jasper",
+      "date": "2026-01-18",
+      "state": "IN",
+      "county": "Dubois",
+      "city": "Jasper",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Jasper Lofts stovetop fire",
+      "summary": "The fire chief reported the sprinklers had extinguished a third-floor stove fire before crews arrived. Smoke and sprinkler water affected other units, and residents were assisted with relocation.",
+      "sources": [
+        [
+          "Dubois County Free Press",
+          "https://duboiscountyfreepress.com/stove-fire-causes-evacuation-of-jasper-lofts/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-01-16-madison",
+      "date": "2026-01-16",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Cooking fire on Rise Lane",
+      "summary": "Madison firefighters confirmed that a sprinkler extinguished burning cooking oil in an apartment. The fire damaged cabinets but did not extend to adjacent walls.",
+      "sources": [
+        [
+          "City of Madison Fire Department",
+          "https://www.cityofmadison.com/fire/daily-reports/2026-01-16/automatic-fire-sprinkler-extinguishes-cooking-fire"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1
+    },
+    {
+      "id": "us-2026-01-06-gastonia",
+      "date": "2026-01-06",
+      "state": "NC",
+      "county": "Gaston",
+      "city": "Gastonia",
+      "type": "Nursing home",
+      "outcome": "Controlled",
+      "title": "Resident room fire at nursing home",
+      "summary": "The fire chief credited the sprinkler system with preventing spread of a resident's room fire before firefighters completed suppression. Staff and firefighters assisted evacuation; no injuries were reported.",
+      "sources": [
+        [
+          "Gastonia Gazette",
+          "https://www.gastongazette.com/story/news/local/2026/01/06/no-injuries-reported-after-gastonia-nursing-home-fire/88047134007/"
+        ],
+        [
+          "Sprinkler Saves (republished fire chief account)",
+          "https://sprinklersaves.com/tag/north-carolina/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
+    },
+    {
+      "id": "us-2026-01-04-franklin",
+      "date": "2026-01-04",
+      "state": "TN",
+      "county": "Williamson",
+      "city": "Franklin",
+      "type": "Industrial",
+      "outcome": "Controlled",
+      "title": "Manufacturing equipment fire",
+      "summary": "The fire battalion chief reported partial suppression by the automatic sprinkler system, with damage confined to industrial equipment and an associated vent tower. No injuries were reported.",
+      "sources": [
+        [
+          "Plant Services",
+          "https://www.plantservices.com/industry-news/news/55341450/superior-essex-factory-in-tennessee-suffers-fire-in-machinery-partial-closure"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
     }
   ]
 }
