@@ -1,7 +1,45 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "records": [
+    {
+      "id": "us-2026-12-24-los-angeles-sun-valley",
+      "date": "2026-12-24",
+      "state": "CA",
+      "county": "Los Angeles",
+      "city": "Los Angeles",
+      "type": "Residential building",
+      "outcome": "Activated; effectiveness unspecified",
+      "title": "Unit fire in Sun Valley",
+      "summary": "The Los Angeles Fire Department reported that sprinklers were operating on the first floor when firefighters reached a two-story residential building. Crews extinguished a small unit fire; paramedics assessed three patients.",
+      "sources": [
+        [
+          "Los Angeles Fire Department",
+          "https://lafd.org/alert/knockdown-structure-fire-12242026-inc1602"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "note": "The incident alert confirms activation, but does not establish the suppression attributable to sprinklers."
+    },
+    {
+      "id": "us-2026-12-23-los-angeles-chinatown",
+      "date": "2026-12-23",
+      "state": "CA",
+      "county": "Los Angeles",
+      "city": "Los Angeles",
+      "type": "Residential building",
+      "outcome": "Controlled",
+      "title": "Residential unit fire in Chinatown",
+      "summary": "The Los Angeles Fire Department reported that sprinklers restricted a fire within a unit of a six-story residential building. A lithium-ion battery was involved, and crews managed remaining smoke, water and hazardous materials.",
+      "sources": [
+        [
+          "Los Angeles Fire Department",
+          "https://lafd.org/alert/knockdown-structure-fire-12232026-inc0835"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "note": "Operational report; the final cause and extinguishment by sprinklers were not established."
+    },
     {
       "id": "us-2026-12-22-roswell",
       "date": "2026-12-22",
@@ -40,6 +78,25 @@
       "evidence": "Media citing fire officials"
     },
     {
+      "id": "us-2026-12-21-madison",
+      "date": "2026-12-21",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Kitchen fire in a 65-unit apartment building",
+      "summary": "Madison Fire Department credited one sprinkler with stopping a cooking fire in an apartment building. Crews found sprinkler water flowing and checked for extension. Damage was minimal and no injuries were reported.",
+      "sources": [
+        [
+          "City of Madison Fire Department",
+          "https://www.cityofmadison.com/fire/daily-reports/2026-12-21/sprinkler-stops-kitchen-fire-in-65-unit-apartment-building"
+        ]
+      ],
+      "evidence": "Official fire agency",
+      "heads": 1
+    },
+    {
       "id": "us-2026-12-17-bloomingdale",
       "date": "2026-12-17",
       "state": "IL",
@@ -58,6 +115,29 @@
       "evidence": "Industry reporting",
       "heads": 1,
       "note": "Sprinkler performance and reopening are attributed to Hoffer’s LinkedIn report, reviewed from a submitted screenshot; the original post permalink was unavailable. Dispatch confirms the date and location, but its preliminary report suggested extension; it does not establish final fire spread or sprinkler performance."
+    },
+    {
+      "id": "md-2026-12-16-annapolis",
+      "date": "2026-12-16",
+      "state": "MD",
+      "county": "Anne Arundel",
+      "city": "Annapolis",
+      "type": "Townhome",
+      "outcome": "Controlled",
+      "title": "Third-floor bedroom fire on Brightwater Drive",
+      "summary": "Local reports quoting Annapolis fire officials credited residential sprinklers with preventing a bedroom fire from spreading to the lower floors of a townhome. Responding firefighters brought the fire under control and rescued a dog. The resident and dog received treatment for smoke inhalation.",
+      "sources": [
+        [
+          "Eye On Annapolis",
+          "https://www.eyeonannapolis.net/2026/12/firefighters-rescue-dog-from-annapolis-townhome-fire-linked-to-unattended-candle/"
+        ],
+        [
+          "Patch",
+          "https://patch.com/maryland/annapolis/amp/35418724/dog-rescued-after-unattended-candle-causes-annapolis-house-fire"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "note": "An unattended candle was identified as the preliminary cause; investigation was ongoing."
     },
     {
       "id": "md-2026-12-13-silver-spring",
