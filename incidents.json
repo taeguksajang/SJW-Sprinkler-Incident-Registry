@@ -21,6 +21,24 @@
       "evidence": "Official fire agency"
     },
     {
+      "id": "us-2026-12-25-las-vegas",
+      "date": "2026-12-25",
+      "state": "NV",
+      "county": "Clark",
+      "city": "Las Vegas",
+      "type": "Hotel",
+      "outcome": "Extinguished",
+      "title": "Fifth-floor hotel room fire",
+      "summary": "Las Vegas firefighters found that sprinklers had extinguished a fire in a fifth-floor room at a La Quinta Inn. The fire stayed within the room, and one person was taken to a trauma center for care.",
+      "evidence": "Media citing fire officials",
+      "sources": [
+        [
+          "FOX5 Las Vegas",
+          "https://www.fox5vegas.com/2026/12/25/firefighters-respond-hotel-fire-northwest-las-vegas/?outputType=amp"
+        ]
+      ]
+    },
+    {
       "id": "us-2026-12-24-los-angeles-sun-valley",
       "date": "2026-12-24",
       "state": "CA",
@@ -460,6 +478,28 @@
       ],
       "evidence": "Media citing fire officials",
       "heads": 1
+    },
+    {
+      "id": "us-2026-11-16-washington-tingey-street",
+      "date": "2026-11-16",
+      "state": "DC",
+      "county": "District of Columbia",
+      "city": "Washington",
+      "type": "Apartments",
+      "outcome": "Controlled",
+      "title": "Trash compactor fire in Tingey Street apartment building",
+      "summary": "DC Fire and EMS reported that firefighters extinguished a lower-level trash compactor fire with help from the sprinkler system. Smoke reached upper floors through the trash chute. No injuries or displacements were reported.",
+      "evidence": "Official fire agency",
+      "sources": [
+        [
+          "DC Fire and EMS Department (archived post)",
+          "https://teapawt.org/dcfireems/status/2122434892000804942"
+        ],
+        [
+          "DC Fire and EMS Department (archived final update)",
+          "https://teapawt.org/dcfireems/status/2122452403718889787"
+        ]
+      ]
     },
     {
       "id": "us-2026-11-13-carol-stream",
@@ -948,6 +988,28 @@
       ],
       "evidence": "Industry association citing fire officials",
       "heads": 1
+    },
+    {
+      "id": "us-2026-08-10-kalispell",
+      "date": "2026-08-10",
+      "state": "MT",
+      "county": "Flathead",
+      "city": "Kalispell",
+      "type": "High school",
+      "outcome": "Activated; effectiveness unspecified",
+      "title": "Classroom fire at Glacier High School",
+      "summary": "Kalispell Public Schools reported that the sprinkler system discharged during a fire at Glacier High School. The superintendent said the school primarily sustained water damage. Reporting did not specify how much fire suppression the system provided.",
+      "evidence": "Media citing school officials",
+      "sources": [
+        [
+          "Daily Inter Lake",
+          "https://dailyinterlake.com/news/2026/aug/28/kalispell-public-schools-leader-gives-fire-damage-cleanup-update-at-high-school-and-elementary-edgerton-elementary-to-delay-special-ed-pre-k-program-start-date/"
+        ],
+        [
+          "Anderson Broadcasting (Kalispell Police Department release)",
+          "https://www.andersonbroadcasting.com/kalispell-police-department-press-release-suspected-arson-incidents-at-edgerton-elementary-and-glacier-high-school/"
+        ]
+      ]
     },
     {
       "id": "us-2026-08-02-killeen",
