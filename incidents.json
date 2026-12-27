@@ -1619,7 +1619,8 @@
       ],
       "evidence": "Official fire agency",
       "heads": 1,
-      "dateBasis": "March 11 dispatch date from the Madison Fire Department incident report. The original registry ID was retained."
+      "dateBasis": "Dispatch date",
+      "note": "March 11 dispatch date from the Madison Fire Department incident report. The original registry ID was retained."
     },
     {
       "id": "us-2026-03-10-cranston",
