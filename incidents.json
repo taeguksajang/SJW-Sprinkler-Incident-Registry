@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "records": [
     {
       "id": "us-2026-12-24-los-angeles-sun-valley",
@@ -95,6 +95,33 @@
       ],
       "evidence": "Official fire agency",
       "heads": 1
+    },
+    {
+      "id": "us-2026-12-18-thornton",
+      "date": "2026-12-18",
+      "state": "CO",
+      "county": "Adams",
+      "city": "Thornton",
+      "type": "Senior apartments",
+      "outcome": "Controlled",
+      "title": "Third-floor fire at Junegrass Apartments",
+      "summary": "Thornton Fire reported that the sprinkler system operated and helped keep the fire within the third-floor apartment where it began. Smoke and water affected multiple floors, leaving 16 units initially uninhabitable. No injuries were reported.",
+      "sources": [
+        [
+          "Denver7",
+          "https://www.denver7.com/news/local-news/over-a-dozen-residents-displaced-after-fire-at-thornton-apartment-complex"
+        ],
+        [
+          "CBS Colorado",
+          "https://www.cbsnews.com/colorado/news/thornton-colorado-apartment-fire-16-units-damaged/"
+        ],
+        [
+          "Maiker Housing Partners",
+          "https://maikerhp.org/coming-together-for-our-junegrass-community/"
+        ]
+      ],
+      "evidence": "Media citing fire officials",
+      "dateBasis": "December 18 is confirmed by Maiker Housing Partners and a date correction from Thornton Fire."
     },
     {
       "id": "us-2026-12-17-bloomingdale",
