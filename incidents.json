@@ -1,43 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-26",
   "records": [
-    {
-      "id": "us-2026-12-25-everett",
-      "date": "2026-12-25",
-      "state": "WA",
-      "county": "Snohomish",
-      "city": "Everett",
-      "type": "Apartments",
-      "outcome": "Controlled",
-      "title": "Fifth-floor couch fire at Four Corners Apartments",
-      "summary": "Everett Fire found that sprinklers had controlled a couch fire in a fifth-floor apartment. No injuries were reported. Water and electrical damage displaced at least 20 people, according to the initial count.",
-      "sources": [
-        [
-          "Everett Fire Department",
-          "https://www.everettwa.gov/m/NewsFlash/Home/Detail/4562"
-        ]
-      ],
-      "evidence": "Official fire agency"
-    },
-    {
-      "id": "us-2026-12-25-las-vegas",
-      "date": "2026-12-25",
-      "state": "NV",
-      "county": "Clark",
-      "city": "Las Vegas",
-      "type": "Hotel",
-      "outcome": "Extinguished",
-      "title": "Fifth-floor hotel room fire",
-      "summary": "Las Vegas firefighters found that sprinklers had extinguished a fire in a fifth-floor room at a La Quinta Inn. The fire stayed within the room, and one person was taken to a trauma center for care.",
-      "evidence": "Media citing fire officials",
-      "sources": [
-        [
-          "FOX5 Las Vegas",
-          "https://www.fox5vegas.com/2026/12/25/firefighters-respond-hotel-fire-northwest-las-vegas/?outputType=amp"
-        ]
-      ]
-    },
     {
       "id": "us-2026-12-24-los-angeles-sun-valley",
       "date": "2026-12-24",
@@ -133,33 +97,6 @@
       "heads": 1
     },
     {
-      "id": "us-2026-12-18-thornton",
-      "date": "2026-12-18",
-      "state": "CO",
-      "county": "Adams",
-      "city": "Thornton",
-      "type": "Senior apartments",
-      "outcome": "Controlled",
-      "title": "Third-floor fire at Junegrass Apartments",
-      "summary": "Thornton Fire reported that the sprinkler system operated and helped keep the fire within the third-floor apartment where it began. Smoke and water affected multiple floors, leaving 16 units initially uninhabitable. No injuries were reported.",
-      "sources": [
-        [
-          "Denver7",
-          "https://www.denver7.com/news/local-news/over-a-dozen-residents-displaced-after-fire-at-thornton-apartment-complex"
-        ],
-        [
-          "CBS Colorado",
-          "https://www.cbsnews.com/colorado/news/thornton-colorado-apartment-fire-16-units-damaged/"
-        ],
-        [
-          "Maiker Housing Partners",
-          "https://maikerhp.org/coming-together-for-our-junegrass-community/"
-        ]
-      ],
-      "evidence": "Media citing fire officials",
-      "dateBasis": "December 18 is confirmed by Maiker Housing Partners and a date correction from Thornton Fire."
-    },
-    {
       "id": "us-2026-12-17-bloomingdale",
       "date": "2026-12-17",
       "state": "IL",
@@ -221,42 +158,6 @@
       "evidence": "Media citing fire officials"
     },
     {
-      "id": "us-2026-12-14-pleasanton",
-      "date": "2026-12-14",
-      "state": "CA",
-      "county": "Alameda",
-      "city": "Pleasanton",
-      "type": "Apartments",
-      "outcome": "Controlled",
-      "title": "Apartment fire at The Galloway",
-      "summary": "Livermore-Pleasanton Fire credited sprinklers with containing a second-floor apartment fire. Two units sustained water damage, four residents were displaced, and no injuries were reported.",
-      "sources": [
-        [
-          "Pleasanton Weekly",
-          "https://www.pleasantonweekly.com/fire-wildfire/2026/12/15/sprinklers-help-contain-apartment-fire-in-pleasanton/"
-        ]
-      ],
-      "evidence": "Media citing fire officials"
-    },
-    {
-      "id": "md-2026-12-14-college-park",
-      "date": "2026-12-14",
-      "state": "MD",
-      "county": "Prince George’s",
-      "city": "College Park",
-      "type": "Student housing",
-      "outcome": "Activated; effectiveness unspecified",
-      "title": "Bedroom fire at University of Maryland’s Prince George’s Hall",
-      "summary": "University officials reported that the sprinkler system operated during a small third-floor bedroom fire. The building was evacuated and no injuries were reported. Water damage affected much of the residence hall.",
-      "sources": [
-        [
-          "University of Maryland Residential Facilities",
-          "https://drf.umd.edu/articles/prince-georges-hall-incident-communications"
-        ]
-      ],
-      "evidence": "Official university report"
-    },
-    {
       "id": "md-2026-12-13-silver-spring",
       "date": "2026-12-13",
       "state": "MD",
@@ -296,24 +197,6 @@
         ]
       ],
       "evidence": "Media citing fire officials"
-    },
-    {
-      "id": "us-2026-12-09-honolulu",
-      "date": "2026-12-09",
-      "state": "HI",
-      "county": "Honolulu",
-      "city": "Honolulu",
-      "type": "High-rise",
-      "outcome": "Activated; effectiveness unspecified",
-      "title": "Fifth-floor high-rise fire in Waikiki",
-      "summary": "Honolulu firefighters found the sprinkler system operating in a fifth-floor unit. Crews used handlines to control the fire and checked for extension. The department confirmed extinguishment after overhaul.",
-      "sources": [
-        [
-          "Honolulu Fire Department",
-          "https://fire.honolulu.gov/2026/12/10/three-alarm-high-rise-fire-extinguished-in-waikiki/"
-        ]
-      ],
-      "evidence": "Official fire agency"
     },
     {
       "id": "us-2026-12-07-madison",
@@ -357,65 +240,6 @@
       "note": "Incident date established from the Monday incident described in KCRG's December 8 report. The number of operated sprinklers was not reported."
     },
     {
-      "id": "us-2026-12-05-champaign",
-      "date": "2026-12-05",
-      "state": "IL",
-      "county": "Champaign",
-      "city": "Champaign",
-      "type": "Apartments",
-      "outcome": "Extinguished",
-      "title": "Second-floor stovetop fire",
-      "summary": "The Northern Illinois Fire Sprinkler Advisory Board, citing the Champaign deputy fire marshal, reported that one sprinkler extinguished a stovetop fire in a second-floor apartment. No injuries were reported.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/12/fire-sprinkler-extinguishes-apartment-fire-2/"
-        ]
-      ],
-      "evidence": "Industry association citing fire officials",
-      "heads": 1
-    },
-    {
-      "id": "us-2026-11-30-lincoln",
-      "date": "2026-11-30",
-      "state": "NE",
-      "county": "Lancaster",
-      "city": "Lincoln",
-      "type": "Apartments",
-      "outcome": "Controlled",
-      "title": "Stovetop fire at The Flats at Leighton District",
-      "summary": "Sprinklers helped keep a kitchen fire to the stovetop. Water damage affected the apartment and hallway, and Lincoln Fire and Rescue confirmed that at least one resident was displaced.",
-      "sources": [
-        [
-          "10/11 NOW",
-          "https://www.1011now.com/2026/11/30/kitchen-fire-causes-10000-damage-lincoln-apartment/"
-        ]
-      ],
-      "evidence": "Media citing fire officials"
-    },
-    {
-      "id": "us-2026-11-29-naperville",
-      "date": "2026-11-29",
-      "state": "IL",
-      "county": "DuPage",
-      "city": "Naperville",
-      "type": "Commercial building",
-      "outcome": "Controlled",
-      "title": "Fourth-floor mechanical room fire",
-      "summary": "Naperville Fire credited the automatic suppression system with helping control a commercial building fire that stayed in its mechanical room. Crews deployed a hose line and extinguished hot spots. No injuries were reported.",
-      "sources": [
-        [
-          "Naperville Fire Department",
-          "https://www.naperville.il.us/m/newsflash/Home/Detail/104"
-        ],
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/11/fire-sprinklers-extinguish-fire-in-commercial-building/"
-        ]
-      ],
-      "evidence": "Official fire agency"
-    },
-    {
       "id": "us-2026-11-28-shreveport",
       "date": "2026-11-28",
       "state": "LA",
@@ -433,109 +257,6 @@
       ],
       "evidence": "Media citing fire officials",
       "note": "The official account cited by KSLA confirms activation and containment, but does not separately establish sprinkler effectiveness."
-    },
-    {
-      "id": "us-2026-11-22-st-charles",
-      "date": "2026-11-22",
-      "state": "IL",
-      "county": "Kane",
-      "city": "St. Charles",
-      "type": "Motel",
-      "outcome": "Extinguished",
-      "title": "Guest-room fire at Geneva Motel Inn",
-      "summary": "CBS Chicago reported that the motel sprinkler system extinguished the fire. Firefighters found a person in a room, and that person was taken to a hospital.",
-      "sources": [
-        [
-          "CBS Chicago",
-          "https://www.cbsnews.com/chicago/news/person-hurt-in-fire-at-motel-in-st-charles-illinois/"
-        ],
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/11/fire-sprinklers-extinguish-motel-fire/"
-        ]
-      ],
-      "evidence": "Media report"
-    },
-    {
-      "id": "us-2026-11-20-streator",
-      "date": "2026-11-20",
-      "state": "IL",
-      "county": "LaSalle",
-      "city": "Streator",
-      "type": "Retail",
-      "outcome": "Extinguished",
-      "title": "Break-room fire at Walmart",
-      "summary": "Streator firefighters found that a single sprinkler had put out a small fire in the store break room. Minor water damage was reported and no one was injured.",
-      "sources": [
-        [
-          "25News Now",
-          "https://www.25newsnow.com/2026/11/20/sprinkler-system-credited-putting-out-fire-streator-walmart/"
-        ],
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/11/fire-sprinklers-extinguish-fire-at-walmart-2/"
-        ]
-      ],
-      "evidence": "Media citing fire officials",
-      "heads": 1
-    },
-    {
-      "id": "us-2026-11-16-washington-tingey-street",
-      "date": "2026-11-16",
-      "state": "DC",
-      "county": "District of Columbia",
-      "city": "Washington",
-      "type": "Apartments",
-      "outcome": "Controlled",
-      "title": "Trash compactor fire in Tingey Street apartment building",
-      "summary": "DC Fire and EMS reported that firefighters extinguished a lower-level trash compactor fire with help from the sprinkler system. Smoke reached upper floors through the trash chute. No injuries or displacements were reported.",
-      "evidence": "Official fire agency",
-      "sources": [
-        [
-          "DC Fire and EMS Department (archived post)",
-          "https://teapawt.org/dcfireems/status/2122434892000804942"
-        ],
-        [
-          "DC Fire and EMS Department (archived final update)",
-          "https://teapawt.org/dcfireems/status/2122452403718889787"
-        ]
-      ]
-    },
-    {
-      "id": "us-2026-11-13-carol-stream",
-      "date": "2026-11-13",
-      "state": "IL",
-      "county": "DuPage",
-      "city": "Carol Stream",
-      "type": "Electronics recycling",
-      "outcome": "Controlled",
-      "title": "Fire at COM2 Recycling Solutions",
-      "summary": "The Northern Illinois Fire Sprinkler Advisory Board reported that sprinklers controlled a fire at an electronics recycling facility. No injuries were reported.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/11/fire-sprinklers-contain-fire-at-electronics-recycling-facility/"
-        ]
-      ],
-      "evidence": "Industry association report"
-    },
-    {
-      "id": "us-2026-11-03-peru",
-      "date": "2026-11-03",
-      "state": "IL",
-      "county": "LaSalle",
-      "city": "Peru",
-      "type": "Manufacturing",
-      "outcome": "Controlled",
-      "title": "Industrial oven fire at Eakas Corporation",
-      "summary": "Responders found an active fire confined to an oven with the sprinkler system operating. An industry summary credited the sprinklers with control. Employees had evacuated and no injuries were reported.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/11/fire-sprinklers-control-plant-fire/"
-        ]
-      ],
-      "evidence": "Industry association citing local reporting"
     },
     {
       "id": "md-2026-10-22-salisbury",
@@ -580,25 +301,6 @@
       "heads": 1
     },
     {
-      "id": "us-2026-10-20-la-grange",
-      "date": "2026-10-20",
-      "state": "IL",
-      "county": "Cook",
-      "city": "La Grange",
-      "type": "Manufacturing",
-      "outcome": "Controlled",
-      "title": "Dust collection fire at an automotive accessories plant",
-      "summary": "A La Grange Fire Department captain reported that one sprinkler contained a fire involving a metal dust collection bag near a milling machine. Damage to the machine and nearby equipment was limited.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/10/fire-sprinkler-contains-fire-at-automotive-accessories-facility/"
-        ]
-      ],
-      "evidence": "Industry association citing fire officials",
-      "heads": 1
-    },
-    {
       "id": "md-2026-10-19-germantown",
       "date": "2026-10-19",
       "state": "MD",
@@ -616,28 +318,6 @@
       ],
       "evidence": "Media citing fire officials",
       "note": "Incident date inferred from Monday in the October 21 report."
-    },
-    {
-      "id": "us-2026-10-08-tilton",
-      "date": "2026-10-08",
-      "state": "IL",
-      "county": "Vermilion",
-      "city": "Tilton",
-      "type": "Chemical manufacturing",
-      "outcome": "Controlled",
-      "title": "Chemical room fire at Lebanon Chemical",
-      "summary": "Tilton Fire reported that the sprinkler system helped keep the fire inside the chemical room. Firefighters extinguished it. No injuries or hazardous material releases from the building were reported.",
-      "sources": [
-        [
-          "WITY Radio",
-          "https://wityradio.com/2026/10/08/tilton-fire-department-update-chemical-explosion-information-in-tilton/"
-        ],
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/10/fire-sprinklers-contain-chemical-room-fire/"
-        ]
-      ],
-      "evidence": "Media citing fire officials"
     },
     {
       "id": "us-2026-10-07-bismarck",
@@ -676,43 +356,6 @@
       "evidence": "Official fire agency"
     },
     {
-      "id": "us-2026-10-02-frankfort",
-      "date": "2026-10-02",
-      "state": "IL",
-      "county": "Will",
-      "city": "Frankfort",
-      "type": "Assisted living",
-      "outcome": "Controlled",
-      "title": "Resident-room fire at Cedarhurst",
-      "summary": "One sprinkler suppressed a fire in a resident room, according to a Frankfort fire lieutenant. Staff had removed the resident before firefighters arrived. No injuries were reported.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/10/fire-sprinkler-controls-fire-at-assisted-living-facility/"
-        ]
-      ],
-      "evidence": "Industry association citing fire officials",
-      "heads": 1
-    },
-    {
-      "id": "us-2026-10-02-urbana",
-      "date": "2026-10-02",
-      "state": "IL",
-      "county": "Champaign",
-      "city": "Urbana",
-      "type": "Apartments",
-      "outcome": "Controlled",
-      "title": "Second-floor fire at Prairie Green Apartments",
-      "summary": "Urbana Fire reported that the sprinkler system extinguished most of the fire. Firefighters put out the remainder. No civilian or firefighter injuries were reported.",
-      "sources": [
-        [
-          "Urbana Fire Department",
-          "https://www.urbanail.gov/fire-department/page/urbana-fire-department-dispatched-prairie-green-drive"
-        ]
-      ],
-      "evidence": "Official fire agency"
-    },
-    {
       "id": "us-2026-09-30-lebanon",
       "date": "2026-09-30",
       "state": "NH",
@@ -731,42 +374,6 @@
       "evidence": "Official fire agency"
     },
     {
-      "id": "us-2026-09-24-lake-forest",
-      "date": "2026-09-24",
-      "state": "IL",
-      "county": "Lake",
-      "city": "Lake Forest",
-      "type": "Commercial building",
-      "outcome": "Controlled",
-      "title": "Commercial building fire in Lake Forest",
-      "summary": "Crews investigating a commercial alarm found an exterior dumpster fire, then located a fire inside the building that sprinklers were controlling. Firefighters extinguished the remaining fire. No injuries were reported.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/09/fire-sprinklers-contain-commercial-building-fire/"
-        ]
-      ],
-      "evidence": "Industry association citing local reporting"
-    },
-    {
-      "id": "us-2026-09-16-monee",
-      "date": "2026-09-16",
-      "state": "IL",
-      "county": "Will",
-      "city": "Monee",
-      "type": "Industrial building",
-      "outcome": "Extinguished",
-      "title": "Industrial fire in Monee",
-      "summary": "The Northern Illinois Fire Sprinkler Advisory Board cited the Monee Fire Protection District in reporting that sprinklers extinguished an industrial fire. Operations resumed after smoke was cleared. No injuries were reported.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/09/fire-sprinklers-extinguish-industrial-fire/"
-        ]
-      ],
-      "evidence": "Industry association citing fire officials"
-    },
-    {
       "id": "us-2026-09-15-madison",
       "date": "2026-09-15",
       "state": "WI",
@@ -783,44 +390,6 @@
         ]
       ],
       "evidence": "Official fire agency",
-      "heads": 1
-    },
-    {
-      "id": "us-2026-09-14-glendale-heights",
-      "date": "2026-09-14",
-      "state": "IL",
-      "county": "DuPage",
-      "city": "Glendale Heights",
-      "type": "Apartments",
-      "outcome": "Extinguished",
-      "title": "Kitchen fire at Ellyn Crossing Apartments",
-      "summary": "The Bloomingdale Fire Protection District fire marshal reported that one sprinkler extinguished a kitchen fire involving a pot of cleaning liquid. The resident was uninjured and could stay in the unit.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/09/fire-sprinkler-extinguishes-apartment-kitchen-fire/"
-        ]
-      ],
-      "evidence": "Industry association citing fire officials",
-      "heads": 1
-    },
-    {
-      "id": "us-2026-09-11-lake-zurich",
-      "date": "2026-09-11",
-      "state": "IL",
-      "county": "Lake",
-      "city": "Lake Zurich",
-      "type": "Church",
-      "outcome": "Extinguished",
-      "title": "Fire at a church under renovation",
-      "summary": "The Lake Zurich deputy fire marshal reported that a single sprinkler extinguished a fire that started in discarded oil-soaked rags and reached a vaulted ceiling. Firefighters found it out on arrival and reported no injuries.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/09/fire-sprinkler-extinguishes-church-fire/"
-        ]
-      ],
-      "evidence": "Industry association citing fire officials",
       "heads": 1
     },
     {
@@ -971,47 +540,6 @@
       "evidence": "Official fire agency"
     },
     {
-      "id": "us-2026-08-11-elk-grove-village",
-      "date": "2026-08-11",
-      "state": "IL",
-      "county": "Cook",
-      "city": "Elk Grove Village",
-      "type": "Convenience store",
-      "outcome": "Controlled",
-      "title": "Refrigerated display fire at a convenience store",
-      "summary": "An Elk Grove Village fire investigator reported that one sprinkler held a fire in a refrigerated food display while crews extinguished it. Other businesses in the strip mall resumed operations the same day.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/08/fire-sprinkler-controls-convenience-store-fire/"
-        ]
-      ],
-      "evidence": "Industry association citing fire officials",
-      "heads": 1
-    },
-    {
-      "id": "us-2026-08-10-kalispell",
-      "date": "2026-08-10",
-      "state": "MT",
-      "county": "Flathead",
-      "city": "Kalispell",
-      "type": "High school",
-      "outcome": "Activated; effectiveness unspecified",
-      "title": "Classroom fire at Glacier High School",
-      "summary": "Kalispell Public Schools reported that the sprinkler system discharged during a fire at Glacier High School. The superintendent said the school primarily sustained water damage. Reporting did not specify how much fire suppression the system provided.",
-      "evidence": "Media citing school officials",
-      "sources": [
-        [
-          "Daily Inter Lake",
-          "https://dailyinterlake.com/news/2026/aug/28/kalispell-public-schools-leader-gives-fire-damage-cleanup-update-at-high-school-and-elementary-edgerton-elementary-to-delay-special-ed-pre-k-program-start-date/"
-        ],
-        [
-          "Anderson Broadcasting (Kalispell Police Department release)",
-          "https://www.andersonbroadcasting.com/kalispell-police-department-press-release-suspected-arson-incidents-at-edgerton-elementary-and-glacier-high-school/"
-        ]
-      ]
-    },
-    {
       "id": "us-2026-08-02-killeen",
       "date": "2026-08-02",
       "state": "TX",
@@ -1156,25 +684,6 @@
         ]
       ],
       "evidence": "Media citing fire officials",
-      "heads": 1
-    },
-    {
-      "id": "us-2026-06-03-libertyville",
-      "date": "2026-06-03",
-      "state": "IL",
-      "county": "Lake",
-      "city": "Libertyville",
-      "type": "Restaurant",
-      "outcome": "Extinguished",
-      "title": "After-hours fire at Milwalky Taco",
-      "summary": "The Libertyville Fire Department’s director of fire prevention reported that one sprinkler extinguished the fire before crews arrived. The restaurant was unoccupied and reopened within 24 hours.",
-      "sources": [
-        [
-          "Northern Illinois Fire Sprinkler Advisory Board",
-          "https://firesprinklerassoc.org/2026/06/fire-sprinkler-extinguishes-restaurant-fire/"
-        ]
-      ],
-      "evidence": "Industry association citing fire officials",
       "heads": 1
     },
     {
@@ -1598,30 +1107,6 @@
       "heads": 1
     },
     {
-      "id": "us-2026-03-10-madison",
-      "date": "2026-03-11",
-      "state": "WI",
-      "county": "Dane",
-      "city": "Madison",
-      "type": "Apartments",
-      "outcome": "Extinguished",
-      "title": "Cooking fire on North Walbridge Avenue",
-      "summary": "Madison firefighters confirmed that a single sprinkler extinguished a cooking fire in a North Walbridge Avenue apartment. Damage was limited, the building remained habitable, and no injuries were reported.",
-      "sources": [
-        [
-          "Madison Fire Department",
-          "https://www.madison.gov/fire/daily-reports/2026-03-11/cooking-fire-extinguished-by-automatic-sprinkler"
-        ],
-        [
-          "WMTV 15 News",
-          "https://www.wmtv15news.com/2026/03/12/automatic-sprinkler-prevents-serious-fire-damage-madison-apartment-complex/"
-        ]
-      ],
-      "evidence": "Official fire agency",
-      "heads": 1,
-      "dateBasis": "March 11 dispatch date from the Madison Fire Department incident report. The original registry ID was retained."
-    },
-    {
       "id": "us-2026-03-10-cranston",
       "date": "2026-03-10",
       "state": "RI",
@@ -1639,6 +1124,24 @@
       ],
       "evidence": "Media citing fire officials",
       "note": "Although the fire caused major damage, the fire official reported that sprinklers stopped additional spread."
+    },
+    {
+      "id": "us-2026-03-10-madison",
+      "date": "2026-03-10",
+      "state": "WI",
+      "county": "Dane",
+      "city": "Madison",
+      "type": "Apartments",
+      "outcome": "Extinguished",
+      "title": "Cooking fire on North Walbridge Avenue",
+      "summary": "WMTV reported that Madison firefighters found an operated automatic sprinkler and an extinguished cooking fire. Damage was limited and residents could return.",
+      "sources": [
+        [
+          "WMTV 15 News",
+          "https://www.wmtv15news.com/2026/03/12/automatic-sprinkler-prevents-serious-fire-damage-madison-apartment-complex/"
+        ]
+      ],
+      "evidence": "Media citing fire officials"
     },
     {
       "id": "us-2026-03-09-fayetteville",
